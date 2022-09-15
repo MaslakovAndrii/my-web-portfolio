@@ -169,6 +169,24 @@ body.popup-show::after {
 .popup__text p {
   line-height: 130%;
 }
+.popup__order-list {
+  padding: 0 20px;
+}
+.unordered-list__item {
+  padding: 0 20px;
+  position: relative;
+}
+.unordered-list__item::before {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 7px;
+  left: 5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #55bc44;
+}
 
 .popup_show {
   z-index: 150;

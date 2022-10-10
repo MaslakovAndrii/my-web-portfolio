@@ -764,13 +764,13 @@ main::before {
   color: #044289;
 }
 .skills-list__item_color-3 {
-  color: #b93a86;
-}
-.skills-list__item_color-4 {
   color: #f9c513;
 }
+.skills-list__item_color-4 {
+  color: #61dafb;
+}
 .skills-list__item_color-5 {
-  color: #c24e00;
+  color: #764abc;
 }
 .skills-list__item_color-6 {
   color: #d1d5da;

@@ -6,7 +6,7 @@
 	<meta charset="UTF-8">
 	<meta name="format-detection" content="telephone=no">
 	<!-- <style>body{opacity: 0;}</style> -->
-	<link rel="stylesheet" href="css/style.min.css?_v=20220915113059">
+	<link rel="stylesheet" href="css/style.min.css?_v=20221010153616">
 	<!-- <meta name="robots" content="noindex, nofollow"> -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
@@ -23,7 +23,7 @@
 				<div class="start-screen__container">
 					<div class="start-screen__top">
 						<div class="start-screen__content">
-							<h1 class="start-screen__metier">Markup developer</h1>
+							<h1 class="start-screen__metier">Front-end developer</h1>
 							<h2 class="start-screen__name">Andrii Maslakov</h2>
 							<div data-da=".start-screen__top, 767.98" class="start-screen__greeting">
 								<p class="start-screen__text">
@@ -70,10 +70,10 @@
 						<ul class="start-screen__skills skills-list">
 							<li class="skills-list__item skills-list__item_color-1">HTML</li>
 							<li class="skills-list__item skills-list__item_color-2">CSS(SCSS)</li>
-							<li class="skills-list__item skills-list__item_color-4">JavaScript</li>
-							<li class="skills-list__item skills-list__item_color-5">Gulp</li>
+							<li class="skills-list__item skills-list__item_color-3">JavaScript</li>
+							<li class="skills-list__item skills-list__item_color-4">ReactJS</li>
+							<li class="skills-list__item skills-list__item_color-5">Redux</li>
 							<li class="skills-list__item skills-list__item_color-6">Git</li>
-							<li class="skills-list__item skills-list__item_color-3">Figma</li>
 							<span></span>
 						</ul>
 					</div>
@@ -149,6 +149,19 @@
 								<div class="drawer__bottom">
 									<a href="https://maslakovandrii.github.io/chat/" target="_blank" class="drawer__button btn">view</a>
 									<button data-popup="#popup-5" class="drawer__button btn">description</button>
+								</div>
+								<div class="drawer__arrow"></div>
+							</div>
+						</div>
+						<div class="portfolio__card card-portfolio real-card">
+							<picture><source srcset="img/portfolio/dragons-react.webp" type="image/webp"><img src="img/portfolio/dragons-react.png" alt="screen website" class="card-portfolio__image"></picture>
+							<div data-active-drawer class="card-portfolio__drawer drawer drawer_filled">
+								<div class="drawer__top">
+									<h4 class="drawer__title">DragonsApp</h4>
+								</div>
+								<div class="drawer__bottom">
+									<a href="https://maslakovandrii.github.io/DragonsApp/" target="_blank" class="drawer__button btn">view</a>
+									<button data-popup="#popup-6" class="drawer__button btn">description</button>
 								</div>
 								<div class="drawer__arrow"></div>
 							</div>
@@ -242,7 +255,8 @@
 			<div class="popup__content">
 				<button data-close type="button" class="popup__close">Close</button>
 				<div class="popup__text">
-					<p>IT Company Reenbit recruited interns and offered to complete a test task in the form of a small (static) chat.</p>
+					<p>IT Company Reenbit recruited interns and offered to complete a test task in the form of a small
+						(static) chat.</p>
 					<ol class="popup__order-list order-list">
 						<li class="order-list__item">Implemented authorization by Google account.</li>
 						<li class="order-list__item">Search by contacts.</li>
@@ -262,7 +276,34 @@
 			</div>
 		</div>
 	</div>
-	<script src="js/app.min.js?_v=20220915113059"></script>
+	<div id="popup-6" aria-hidden="true" class="popup">
+		<div class="popup__wrapper">
+			<div class="popup__content">
+				<button data-close type="button" class="popup__close">Close</button>
+				<div class="popup__text">
+					<p>IT company MadAppGang recruited interns and offered to complete a test task in the form of a
+						small application for SpaceX API visualization.</p>
+					<p>The application is designed to show data of dragons SpaceX capsules. You can access the data
+						after registration and
+						authentication. Also it is possible to add to favorites and then return to them and delete.
+						User has the ability to edit
+						their profile data.
+					</p>
+					<b>Technologies used in the development:</b>
+					<ol class="popup__order-list order-list">
+						<li class="order-list__item">ReactJS</li>
+						<li class="order-list__item">Redux toolkit</li>
+						<li class="order-list__item">React-router-dom</li>
+						<li class="order-list__item">React-hooks-form</li>
+						<li class="order-list__item">Axios</li>
+						<li class="order-list__item">Firebase</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="js/app.min.js?_v=20221010153616"></script>
 </body>
 
 </html>
